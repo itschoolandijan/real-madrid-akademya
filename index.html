@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real Madrid Academy — Demo futbol akademiyasi</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+<div id="progress"></div>
+
+<nav id="mainNav" class="navbar navbar-expand-xl fixed-top">
+  <div class="container-xxl">
+    <a class="navbar-brand" href="#home">
+      <svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3l17 6v14c0 11-8 18-17 22C15 41 7 34 7 23V9z" fill="#111" stroke="#c9a227" stroke-width="2.5"/><circle cx="24" cy="22" r="8" fill="none" stroke="#fff" stroke-width="2"/><path d="M24 14v16M16 22h16" stroke="#c9a227" stroke-width="2"/></svg>
+      <span>REAL MADRID ACADEMY<small>Demo akademiya konsepsiyasi</small></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menyu"><i class="fa-solid fa-bars"></i></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-xl-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Bosh sahifa</a></li>
+        <li class="nav-item"><a class="nav-link" href="#academy">Akademiya haqida</a></li>
+        <li class="nav-item"><a class="nav-link" href="#groups">Yosh guruhlari</a></li>
+        <li class="nav-item"><a class="nav-link" href="#coaches">Murabbiylar</a></li>
+        <li class="nav-item"><a class="nav-link" href="#odil">Odil Ahmedov</a></li>
+        <li class="nav-item"><a class="nav-link" href="#training">Mashg‘ulotlar</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pitch">Futbol maydoni</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tournaments">Turnirlar</a></li>
+        <li class="nav-item"><a class="nav-link nav-cta" href="#register">Ro‘yxatdan o‘tish</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Aloqa</a></li>
+        <li class="nav-item ms-xl-2"><button class="icon-btn" id="themeBtn" aria-label="Tungi/kunduzgi rejim"><i class="fa-solid fa-sun"></i></button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header id="home" class="hero">
+  <div id="heroSlides"></div>
+  <div class="hero-shade"></div>
+  <div class="container-xxl hero-content">
+    <p class="hero-kicker">Mustaqil akademiya konsepsiyasi (demo)</p>
+    <h1>REAL MADRID ACADEMY</h1>
+    <h2>THE FUTURE STARTS HERE</h2>
+    <p class="lead-text">Har bir buyuk futbolchi orzudan boshlaydi. Biz bilan birga mashq qiling, mahoratingizni rivojlantiring va kelajak chempioniga aylaning!</p>
+    <div class="d-flex flex-wrap gap-3">
+      <a href="#register" class="btn btn-gold">AKADEMIYAGA YOZILISH</a>
+      <a href="#academy" class="btn btn-ghost">AKADEMIYA HAQIDA</a>
+    </div>
+  </div>
+  <button class="hero-arrow prev" id="heroPrev" aria-label="Oldingi"><i class="fa-solid fa-chevron-left"></i></button>
+  <button class="hero-arrow next" id="heroNext" aria-label="Keyingi"><i class="fa-solid fa-chevron-right"></i></button>
+  <div id="heroDots" class="hero-dots"></div>
+</header>
+
+<section class="stats">
+  <div class="container-xxl">
+    <div class="row g-3" id="statsRow"></div>
+    <p class="demo-note text-center mt-3">Statistika — DEMO ma'lumotlar.</p>
+  </div>
+</section>
+
+<section id="kids" class="section">
+  <div class="container-xxl">
+    <h2 class="sec-title">Mashg‘ulotlardan lavhalar</h2>
+    <p class="sec-sub">Rasmni bosing — katta ko‘rinishda ochiladi.</p>
+    <div class="row g-4" id="kidsGrid"></div>
+  </div>
+</section>
+
+<section id="academy" class="section">
+  <div class="container-xxl">
+    <h2 class="sec-title">Akademiya haqida</h2>
+    <p class="sec-sub">Akademiyamiz 7 yoshdan 25 yoshgacha bo‘lgan ishtirokchilarni qabul qiladi. Bu mustaqil demo konsepsiya: Real Madrid CF bilan rasmiy hamkorlik yoki litsenziya mavjud emas.</p>
+    <div class="row g-4" id="academyCards"></div>
+  </div>
+</section>
+
+<section id="groups" class="section">
+  <div class="container-xxl">
+    <h2 class="sec-title">Yosh guruhlari: 7 dan 25 yoshgacha</h2>
+    <div class="row g-4" id="groupGrid"></div>
+  </div>
+</section>
+
+<section id="coaches" class="section alt">
+  <div class="container-xxl">
+    <h2 class="sec-title">Murabbiylar</h2>
+    <p class="sec-sub">Quyidagi profillar — DEMO namunalar. Haqiqiy murabbiylar ma'lumotini shu yerga qo‘shing.</p>
+    <div class="row g-4" id="coachGrid"></div>
+  </div>
+</section>
+
+<section id="odil" class="section">
+  <div class="container-xxl">
+    <h2 class="sec-title">Odil Ahmedov</h2>
+    <div class="notice"><i class="fa-solid fa-circle-info"></i> Bu bo‘lim uning futbolchilik faoliyatiga bag‘ishlangan. Odil Ahmedovning akademiyadagi murabbiyligi, ish joyi yoki hamkorligi tasdiqlanmagan.</div>
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-5"><div class="portrait" id="odilPortrait"></div><p class="demo-note mt-2">Rasm manbasi va litsenziyasi: [to‘ldiring — masalan, Wikimedia Commons muallifi]</p></div>
+      <div class="col-lg-7">
+        <h3 class="odil-name">Odil Alimjonovich Ahmedov</h3>
+        <dl class="profile glass" id="odilProfile"></dl>
+        <div class="row g-3 mb-4" id="odilFacts"></div>
+        <blockquote class="quote">Yosh futbolchilarga: katta yo‘l har kuni bajariladigan oddiy mashqdan, intizomdan va o‘z ustida ishlashdan boshlanadi.<footer>Akademiya tahririyatidan; Odil Ahmedovning iqtibosi emas.</footer></blockquote>
+      </div>
+    </div>
+    <div class="row g-4 mt-1">
+      <div class="col-lg-6"><h3 class="sub-title mt-2">Futbolga kirib kelishi</h3><ul id="odilEarly"></ul></div>
+      <div class="col-lg-6"><h3 class="sub-title mt-2">Yutuqlari</h3><ul id="odilHonors"></ul></div>
+    </div>
+    <h3 class="sub-title">Klublar va faoliyat bosqichlari</h3>
+    <div class="timeline" id="odilTimeline"></div>
+    <p class="demo-note">Yillar manbalarga qarab biroz farq qilishi mumkin; nashrdan oldin rasmiy manbada tekshiring.</p>
+    <h3 class="sub-title">Suratlar</h3>
+    <p class="demo-note">Faqat Odil Ahmedovning o‘zi tushgan, foydalanishga ruxsat berilgan rasmlarni <code>images/odil/</code> papkasiga qo‘ying (masalan, Wikimedia Commons'dagi litsenziyali fotolar).</p>
+    <div class="row g-3" id="odilGallery"></div>
+  </div>
+</section>
+
+<section id="training" class="section alt">
+  <div class="container-xxl">
+    <h2 class="sec-title">Mashg‘ulotlar jadvali</h2>
+    <p class="sec-sub">Jadval namunaviy. Administrator <code>script.js</code> ichidagi <code>SCHEDULE</code> ma'lumotini o‘zgartirishi mumkin.</p>
+    <div class="filters" id="scheduleTabs"></div>
+    <div class="table-responsive glass"><table class="table schedule-table align-middle mb-0"><thead><tr><th>Kun</th><th>Ertalab</th><th>Kunduz</th><th>Kechki</th></tr></thead><tbody id="scheduleBody"></tbody></table></div>
+  </div>
+</section>
+
+<section id="pitch" class="section alt">
+  <div class="container-xxl">
+    <h2 class="sec-title">Futbol maydoni</h2>
+    <p class="sec-sub">105 × 68 metrlik namunaviy maydon chizmasi (yuqoridan ko‘rinish).</p>
+    <div class="row g-3 mb-4" id="pitchStats"></div>
+    <div class="glass p-3 mb-4"><svg id="pitchSvg" viewBox="-4 -4 113 76" role="img" aria-label="Futbol maydoni chizmasi 105x68 metr">
+      <rect x="-4" y="-4" width="113" height="76" fill="#2e7d32"/>
+      <g fill="none" stroke="#fff" stroke-width=".25">
+        <rect x="0" y="0" width="105" height="68"/><line x1="52.5" y1="0" x2="52.5" y2="68"/>
+        <circle cx="52.5" cy="34" r="9.15"/>
+        <rect x="0" y="13.84" width="16.5" height="40.32"/><rect x="88.5" y="13.84" width="16.5" height="40.32"/>
+        <rect x="0" y="24.84" width="5.5" height="18.32"/><rect x="99.5" y="24.84" width="5.5" height="18.32"/>
+        <path d="M16.5 26.69A9.15 9.15 0 0 1 16.5 41.31"/><path d="M88.5 26.69A9.15 9.15 0 0 0 88.5 41.31"/>
+        <path d="M0 1A1 1 0 0 0 1 0"/><path d="M104 0A1 1 0 0 0 105 1"/><path d="M105 67A1 1 0 0 0 104 68"/><path d="M1 68A1 1 0 0 0 0 67"/>
+        <rect x="-2" y="30.34" width="2" height="7.32" stroke-width=".35"/><rect x="105" y="30.34" width="2" height="7.32" stroke-width=".35"/>
+      </g>
+      <g fill="#fff"><circle cx="52.5" cy="34" r=".35"/><circle cx="11" cy="34" r=".35"/><circle cx="94" cy="34" r=".35"/></g>
+      <g fill="#fff" font-size="2.2" font-family="Manrope,sans-serif" text-anchor="middle"><text x="52.5" y="-1.2">105 m</text><text x="-2.2" y="34" transform="rotate(-90 -2.2 34)">68 m</text></g>
+    </svg>
+    <p class="demo-note mt-2 mb-0">Belgilar: markaziy chiziq va doira, jarima maydoni, darvoza maydoni, penalti nuqtasi (11 m), burchak yoylari, darvozalar (7,32 × 2,44 m).</p></div>
+    <div class="row g-3">
+      <div class="col-md-6"><div class="glass p-3 h-100"><h3>FIFA bo‘yicha asosiy o‘lchamlar</h3><ul class="mb-0"><li>Uzunlik: 90–120 m, eni: 45–90 m.</li><li>Xalqaro uchrashuvlar: uzunlik 100–110 m, eni 64–75 m.</li><li>Darvoza: 7,32 m eni, 2,44 m balandligi.</li><li>Penalti nuqtasi: darvoza chizig‘idan 11 m.</li></ul></div></div>
+      <div class="col-md-6"><div class="glass p-3 h-100"><h3>Bolalar uchun kichik formatlar</h3><p class="mb-0">Yosh guruhlari uchun kichik maydonlar (masalan 5×5, 7×7, 9×9) va kichikroq darvozalar ishlatilishi mumkin. Aniq o‘lchamlarni o‘zingizning futbol federatsiyangiz qoidalaridan tekshiring.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="tournaments" class="section">
+  <div class="container-xxl">
+    <h2 class="sec-title">Turnirlar va musobaqalar</h2>
+    <p class="sec-sub">Quyidagi turnirlar, kuboklar va natijalar — DEMO. Haqiqiy yutuqlar paydo bo‘lganda almashtiring.</p>
+    <div class="row g-4" id="tournamentGrid"></div>
+  </div>
+</section>
+
+<section id="register" class="section">
+  <div class="container-xxl">
+    <h2 class="sec-title">Ro‘yxatdan o‘tish</h2>
+    <p class="sec-sub">Demo versiyada ariza brauzeringizning LocalStorage xotirasida saqlanadi.</p>
+    <form id="regForm" class="glass form-box" novalidate>
+      <div class="row g-3">
+        <div class="col-md-6"><label for="childName">Bolaning ism-familiyasi</label><input id="childName" class="form-control" type="text" autocomplete="off"><div class="err" data-for="childName"></div></div>
+        <div class="col-md-6"><label for="parentName">Ota-onasining ismi</label><input id="parentName" class="form-control" type="text"><div class="err" data-for="parentName"></div></div>
+        <div class="col-md-4"><label for="birthDate">Tug‘ilgan sanasi</label><input id="birthDate" class="form-control" type="date"><div class="err" data-for="birthDate"></div></div>
+        <div class="col-md-2"><label for="age">Yoshi</label><input id="age" class="form-control" type="number" min="7" max="25"><div class="err" data-for="age"></div></div>
+        <div class="col-md-6"><label for="phone">Telefon raqami</label><input id="phone" class="form-control" type="tel" placeholder="+998 90 123 45 67"><div class="err" data-for="phone"></div></div>
+        <div class="col-md-6"><label for="ageGroup">Yosh guruhi</label><select id="ageGroup" class="form-select"><option value="">Avtomatik aniqlanadi</option><option>7–9 yosh</option><option>10–12 yosh</option><option>13–15 yosh</option><option>16–18 yosh</option><option>19–25 yosh</option></select><div class="err" data-for="ageGroup"></div></div>
+        <div class="col-md-6"><label for="timeSlot">Mashg‘ulot vaqti</label><select id="timeSlot" class="form-select"><option value="">Tanlang</option><option>Ertalab 08:00–10:00</option><option>Kunduz 14:00–16:00</option><option>Kechki 17:00–19:00</option></select><div class="err" data-for="timeSlot"></div></div>
+        <div class="col-12"><label for="comment">Qo‘shimcha izoh</label><textarea id="comment" class="form-control" rows="3"></textarea></div>
+        <div class="col-12"><button type="submit" class="btn btn-gold">ARIZA YUBORISH</button></div>
+      </div>
+      <div id="formMsg" class="form-msg" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<section id="faq" class="section alt">
+  <div class="container-xxl">
+    <h2 class="sec-title">Ko‘p beriladigan savollar</h2>
+    <div class="accordion" id="faqAcc"></div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="container-xxl">
+    <h2 class="sec-title">Aloqa</h2>
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-phone"></i> <span>[TELEFON RAQAMI — to‘ldiring]</span></li>
+          <li><i class="fa-brands fa-telegram"></i> <a href="#" data-placeholder>[TELEGRAM HAVOLASI — to‘ldiring]</a></li>
+          <li><i class="fa-brands fa-instagram"></i> <a href="#" data-placeholder>[INSTAGRAM HAVOLASI — to‘ldiring]</a></li>
+          <li><i class="fa-solid fa-location-dot"></i> <span>[AKADEMIYA MANZILI — to‘ldiring]</span></li>
+          <li><i class="fa-solid fa-clock"></i> <span>[ISH VAQTI — masalan: Du–Sha 08:00–19:00]</span></li>
+        </ul>
+      </div>
+      <div class="col-lg-7"><div class="map-box"><i class="fa-solid fa-map-location-dot"></i><p>Google Maps xaritasi uchun joy.<br>Google Maps → Ulashish → Xaritani joylash kodidagi <code>&lt;iframe&gt;</code> ni shu yerga qo‘ying.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container-xxl">
+    <div class="row g-4">
+      <div class="col-lg-4"><strong class="foot-brand">REAL MADRID ACADEMY</strong><p>Mustaqil demo akademiya konsepsiyasi. Real Madrid CF bilan bog‘liq emas.</p></div>
+      <div class="col-lg-4"><h4>Menyu</h4><div class="foot-links"><a href="#academy">Akademiya</a><a href="#groups">Yosh guruhlari</a><a href="#odil">Odil Ahmedov</a><a href="#register">Ro‘yxatdan o‘tish</a><a href="#contact">Aloqa</a></div></div>
+      <div class="col-lg-4"><h4>Ijtimoiy tarmoqlar</h4><div class="socials"><a href="#" data-placeholder aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a><a href="#" data-placeholder aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" data-placeholder aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a></div></div>
+    </div>
+    <div class="copy">© <span id="year"></span> Real Madrid Academy (demo). Barcha huquqlar himoyalangan. <a href="#" id="privacyLink">Maxfiylik siyosati</a></div>
+  </div>
+</footer>
+
+<div id="lightbox" class="lightbox" aria-hidden="true"><button id="lbClose" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button><button id="lbPrev" aria-label="Oldingi"><i class="fa-solid fa-chevron-left"></i></button><img id="lbImg" alt=""><button id="lbNext" aria-label="Keyingi"><i class="fa-solid fa-chevron-right"></i></button><p id="lbCap"></p></div>
+
+<button id="toTop" aria-label="Tepaga"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html> 
